@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng/ Oufaa | Devices & Calibration Question Bank</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            arabic: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            slatebrand: {
+              850: '#132036',
+              900: '#0b1424',
+              950: '#060b14',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Cairo', sans-serif;
+      background-color: #f1f5f9;
+    }
+    .arabic-text {
+      font-family: 'Cairo', sans-serif;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- ==================== 1. ENTRY / WELCOME SCREEN (NO STUDENT NAME INPUT) ==================== -->
+  <div id="welcome-screen" class="flex-1 flex items-center justify-center p-4 sm:p-6 bg-gradient-to-br from-slatebrand-950 via-slatebrand-900 to-indigo-950">
+    <div class="w-full max-w-2xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200/80 animate-fade-in">
+      <!-- Top Brand Banner -->
+      <div class="bg-gradient-to-r from-slatebrand-900 via-indigo-900 to-emerald-900 px-6 py-9 sm:px-10 text-center relative overflow-hidden">
+        <!-- Decorative Medical Pulse / Waveform SVG -->
+        <svg class="absolute inset-0 w-full h-full opacity-15 pointer-events-none" viewBox="0 0 400 180" fill="none">
+          <path d="M0 90 H95 L112 55 L130 130 L150 35 L168 115 L182 90 H400" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M0 145 H140 L160 125 H260 L280 155 H400" stroke="#818cf8" stroke-width="2" />
+        </svg>
+
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs sm:text-sm font-bold tracking-wide mb-3">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Eng/ Oufaa | Medical &amp; Electronic Devices Question Bank</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+          Eng/ Oufaa
+        </h1>
+        <p class="text-indigo-100 text-base sm:text-xl mt-2.5 font-bold">
+          Medical &amp; Electronic Testing Devices — Question Bank
+        </p>
+      </div>
+
+      <!-- Body Content -->
+      <div class="p-6 sm:p-8 space-y-6">
+        <!-- Summary Badges -->
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5">
+            <div class="text-2xl sm:text-3xl font-black text-slatebrand-900">108</div>
+            <div class="text-xs text-slate-600 font-bold mt-0.5">Total Questions</div>
+          </div>
+          <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-3.5">
+            <div class="text-2xl sm:text-3xl font-black text-indigo-700">95</div>
+            <div class="text-xs text-indigo-900 font-bold mt-0.5">Multiple Choice</div>
+          </div>
+          <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3.5">
+            <div class="text-2xl sm:text-3xl font-black text-emerald-700">13</div>
+            <div class="text-xs text-emerald-900 font-bold mt-0.5">True / False</div>
+          </div>
+        </div>
+
+        <!-- Feature Badges -->
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <span class="px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold">
+            ✓ Instant Grading
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200 text-xs font-bold">
+            📊 Live Scoreboard
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-bold arabic-text">
+            💡 Arabic &amp; English Explanations
+          </span>
+        </div>
+
+        <!-- Practice Mode Selector -->
+        <div>
+          <label class="block text-sm font-bold text-slate-700 mb-2">
+            Choose Section to Start <span class="text-slate-400 font-normal arabic-text">(اختر القسم للتدريب)</span>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="welcome-section-selector">
+            <button type="button" data-section="all" class="welcome-sec-btn flex items-center justify-between p-3.5 rounded-2xl border-2 border-indigo-600 bg-indigo-50/70 text-left transition">
+              <div>
+                <div class="font-bold text-sm text-slatebrand-900">All Questions</div>
+                <div class="text-xs text-slate-500">Full Bank</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-bold">108</span>
+            </button>
+
+            <button type="button" data-section="mcq" class="welcome-sec-btn flex items-center justify-between p-3.5 rounded-2xl border-2 border-slate-200 hover:border-indigo-400 bg-white text-left transition">
+              <div>
+                <div class="font-bold text-sm text-slatebrand-900">Multiple Choice</div>
+                <div class="text-xs text-slate-500">Q1 – Q95</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">95</span>
+            </button>
+
+            <button type="button" data-section="tf" class="welcome-sec-btn flex items-center justify-between p-3.5 rounded-2xl border-2 border-slate-200 hover:border-indigo-400 bg-white text-left transition">
+              <div>
+                <div class="font-bold text-sm text-slatebrand-900">True / False</div>
+                <div class="text-xs text-slate-500">Q1 – Q13</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">13</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Direct Start Button -->
+        <button
+          id="start-exam-btn"
+          type="button"
+          class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-600 hover:from-indigo-700 hover:via-blue-700 hover:to-emerald-700 text-white font-extrabold text-base sm:text-lg shadow-lg shadow-indigo-600/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2.5"
+        >
+          <span>Start Exam Now</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Footer -->
+      <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Prepared by <strong class="text-slatebrand-900">Eng/ Oufaa</strong></span>
+        <span>Medical &amp; Electronic Testing Devices</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. ACTIVE EXAM SCREEN ==================== -->
+  <div id="exam-screen" class="hidden flex-1 flex flex-col">
+    <!-- Sticky Top Live Scoreboard Header -->
+    <header class="sticky top-0 z-30 bg-slatebrand-900/95 backdrop-blur-md text-white shadow-xl border-b border-slate-800">
+      <div class="max-w-5xl mx-auto px-3 sm:px-5 py-3">
+        <!-- Top Row: Brand + Live Stats + Finish Button -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <!-- Brand -->
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-emerald-500 flex items-center justify-center font-black text-white text-sm sm:text-base shrink-0 shadow">
+              EO
+            </div>
+            <div>
+              <div class="font-black text-sm sm:text-base text-white tracking-tight leading-none">
+                Eng/ Oufaa
+              </div>
+              <div class="text-[11px] text-emerald-300 font-semibold mt-0.5 hidden sm:block">
+                Medical &amp; Electronic Devices Bank
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Scoreboard Counters -->
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <!-- Solved Counter -->
+            <div class="px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-xs sm:text-sm font-bold text-slate-200">
+              Solved: <span id="live-solved" class="text-indigo-300">0 / 108</span>
+            </div>
+
+            <!-- Live Score Percentage -->
+            <div class="px-2.5 py-1.5 rounded-xl bg-indigo-500/20 border border-indigo-400/30 text-xs sm:text-sm font-bold text-indigo-200">
+              Score: <span id="live-score" class="text-white">0%</span>
+            </div>
+
+            <!-- Live Correct Badge -->
+            <div class="px-2.5 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-xs sm:text-sm font-extrabold text-emerald-300">
+              ✓ <span id="live-correct">0</span>
+            </div>
+
+            <!-- Live Wrong Badge -->
+            <div class="px-2.5 py-1.5 rounded-xl bg-red-500/20 border border-red-500/40 text-xs sm:text-sm font-extrabold text-red-300">
+              ✗ <span id="live-wrong">0</span>
+            </div>
+
+            <!-- Finish Button -->
+            <button
+              id="header-finish-btn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold shadow transition"
+            >
+              Finish &amp; View Result
+            </button>
+          </div>
+        </div>
+
+        <!-- Integrated Section Filter Tabs -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pt-2.5 mt-2.5 border-t border-slate-800/90 pb-0.5">
+          <button type="button" data-filter="all" class="exam-filter-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white whitespace-nowrap transition">
+            All Questions (108)
+          </button>
+          <button type="button" data-filter="mcq" class="exam-filter-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 whitespace-nowrap transition">
+            Multiple Choice (Q1–95)
+          </button>
+          <button type="button" data-filter="tf" class="exam-filter-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 whitespace-nowrap transition">
+            True / False (Q1–13)
+          </button>
+          <button type="button" data-filter="wrong" id="tab-wrong-btn" class="exam-filter-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-red-300 hover:bg-slate-700 whitespace-nowrap transition">
+            Wrong Answers Only (0)
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden mt-2">
+          <div id="progress-bar" class="h-full bg-gradient-to-r from-indigo-400 via-blue-400 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Questions Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6 sm:py-8 space-y-5">
+      <div id="questions-list" class="space-y-5"></div>
+
+      <!-- Bottom Finish Card -->
+      <div class="bg-white rounded-3xl p-6 shadow-md border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <h3 class="font-extrabold text-slatebrand-900 text-base sm:text-lg">Finished Practicing?</h3>
+          <p class="text-xs sm:text-sm text-slate-500">Click below to view your final percentage score, solved count, and full review.</p>
+        </div>
+        <button
+          id="bottom-finish-btn"
+          type="button"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-600/20 transition transform active:scale-[0.99]"
+        >
+          Finish &amp; View Result
+        </button>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500">
+      Prepared by <strong class="text-slatebrand-900">Eng/ Oufaa</strong> • Medical &amp; Electronic Testing Devices Question Bank
+    </footer>
+  </div>
+
+  <!-- ==================== 3. FINAL RESULTS SCREEN (NO STUDENT NAME) ==================== -->
+  <div id="result-screen" class="hidden flex-1 flex flex-col">
+    <header class="bg-slatebrand-900 text-white py-4 px-4 shadow">
+      <div class="max-w-4xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-emerald-500 flex items-center justify-center font-black text-sm">EO</div>
+          <span class="font-black text-base sm:text-lg">Eng/ Oufaa | Devices &amp; Calibration Bank</span>
+        </div>
+        <button id="restart-top-btn" type="button" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-bold transition">
+          Restart Exam ↻
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6 sm:py-8 space-y-6">
+      <!-- Summary Card -->
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden animate-fade-in">
+        <div class="bg-gradient-to-r from-slatebrand-900 via-indigo-900 to-emerald-900 p-6 sm:p-8 text-center text-white">
+          <div class="text-xs font-bold uppercase tracking-widest text-emerald-300 mb-1">
+            Eng/ Oufaa • Medical &amp; Electronic Testing Devices
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1">Final Exam Results</h2>
+          <p id="result-badge" class="inline-block mt-3 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+            Practice Completed
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <!-- Stats Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+            <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 col-span-2 sm:col-span-1">
+              <div id="res-percentage" class="text-3xl font-black text-indigo-700">0%</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">Final Score <span class="arabic-text">(النسبة)</span></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div id="res-total" class="text-3xl font-black text-slatebrand-900">108</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">Total Qs <span class="arabic-text">(الإجمالي)</span></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200">
+              <div id="res-solved" class="text-3xl font-black text-blue-700">0</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">Solved <span class="arabic-text">(المحلول)</span></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+              <div id="res-correct" class="text-3xl font-black text-emerald-600">0</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">Correct <span class="arabic-text">(الصح)</span></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-red-50 border border-red-200">
+              <div id="res-wrong" class="text-3xl font-black text-red-600">0</div>
+              <div class="text-xs font-bold text-slate-600 mt-1">Wrong <span class="arabic-text">(الغلط)</span></div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+            <button id="review-wrong-jump-btn" type="button" class="px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+              <span>Review Wrong Answers</span>
+              <span class="arabic-text">(مراجعة الغلط)</span>
+            </button>
+            <button id="restart-main-btn" type="button" class="px-6 py-3.5 rounded-xl bg-slatebrand-900 hover:bg-slatebrand-850 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+              <span>Restart Exam</span>
+              <span>↻</span>
+            </button>
+            <button id="back-home-btn" type="button" class="px-6 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">
+              Back to Start Screen
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Filter Tabs -->
+      <div id="review-section-anchor" class="flex flex-wrap items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+        <span class="font-bold text-sm text-slatebrand-900">Detailed Review &amp; Corrections:</span>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-revfilter="all" class="rev-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slatebrand-900 text-white transition">
+            All Questions (108)
+          </button>
+          <button type="button" data-revfilter="wrong" class="rev-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-red-50 text-red-700 border border-red-200 hover:bg-red-100 transition">
+            Wrong Answers Only <span class="arabic-text">(الغلط فقط)</span>
+          </button>
+          <button type="button" data-revfilter="correct" class="rev-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">
+            Correct Answers
+          </button>
+        </div>
+      </div>
+
+      <!-- Review List -->
+      <div id="review-list" class="space-y-4"></div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500">
+      Prepared by <strong class="text-slatebrand-900">Eng/ Oufaa</strong> • Medical &amp; Electronic Testing Devices Question Bank
+    </footer>
+  </div>
+
+  <!-- ==================== COMPLETE 108-QUESTION BANK & ENGINE ==================== -->
+  <script>
+    const QUESTION_BANK = [
+      // ==================== PART 1: MULTIPLE CHOICE QUESTIONS (Q1 - Q95) ====================
+      {
+        id: 1, section: "mcq", badge: "MCQ • Q1",
+        question: "_____ is the process of verifying that a device is within the manufacturer's specifications for certain measurement capabilities.",
+        options: ["a- Testing", "b- Calibration", "c- General testing", "d- General calibration"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Calibration — المعايرة هي عملية التحقق من أن الجهاز يعمل ضمن مواصفات الشركة المصنعة."
+      },
+      {
+        id: 2, section: "mcq", badge: "MCQ • Q2",
+        question: "_____ is not industry specific and is typically used for the measurement, analysis or simulation of a broad range of physical properties or component level troubleshooting.",
+        options: ["a- General Test Equipment", "b- General Basic Equipment", "c- Test equipment", "d- Basic equipment"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) General Test Equipment — أجهزة الاختبار العامة غير مرتبطة بصناعة محددة وتُستخدم لقياس وتحليل نطاق واسع من الخصائص."
+      },
+      {
+        id: 3, section: "mcq", badge: "MCQ • Q3",
+        question: "_____ is used to measure, test, analyze, control, calibrate, display and record data in a wide range of mechanical equipment testing situations.",
+        options: ["a- Electrical equipment", "b- Mechanical equipment", "c- Electronic equipment", "d- a & c"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Mechanical equipment — تُستخدم لاختبار ومعايرة وتسجيل البيانات في حالات اختبار المعدات الميكانيكية."
+      },
+      {
+        id: 4, section: "mcq", badge: "MCQ • Q4",
+        question: "_____ is used to create signals and capture responses from electronic devices under test (DUTs).",
+        options: ["a- Electrical equipment", "b- Mechanical equipment", "c- Electronic equipment", "d- a & c"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) a & c (Electrical & Electronic equipment) — تُستخدم لتوليد الإشارات والتقاط الاستجابة من الأجهزة الإلكترونية تحت الاختبار (DUTs)."
+      },
+      {
+        id: 5, section: "mcq", badge: "MCQ • Q5",
+        question: "Ohmmeter measures _____",
+        options: ["a- Resistance", "b- Volt", "c- Current", "d- Inductance"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Resistance — الأوميتر يُستخدم لقياس المقاومة الكهربية (Resistance)."
+      },
+      {
+        id: 6, section: "mcq", badge: "MCQ • Q6",
+        question: "A multi-meter or a multitester is a _____",
+        options: ["a- Electrical equipment", "b- Mechanical equipment", "c- Electronic equipment", "d- a & c"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Electronic equipment — الملتيميتر يُصنف كجهاز قياس إلكتروني."
+      },
+      {
+        id: 7, section: "mcq", badge: "MCQ • Q7",
+        question: "Typically for DMMs resolution levels of _____ bits are generally used.",
+        options: ["a- 12", "b- 18", "c- 16", "d- 20"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) 16 — دقة التحويل الشائعة في أجهزة الملتيميتر الرقمية (DMMs) هي 16 بت."
+      },
+      {
+        id: 8, section: "mcq", badge: "MCQ • Q8",
+        question: "When in this mode, the DMM sounds when two points are connected to each other.",
+        options: ["a- Continuity", "b- Resistance", "c- Volt", "d- Current"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Continuity — وضع الاستمرارية (البازر) يصدر صوتاً عند اتصال نقطتين ببعضهما."
+      },
+      {
+        id: 9, section: "mcq", badge: "MCQ • Q9",
+        question: "Is the time required for the instrument to settle after the input has been switched.",
+        options: ["a- Settling time", "b- Switch time", "c- Signal measure time", "d- Auto-zero time"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Switch time — حسب بنك الأسئلة، الزمن بعد تبديل الدخل (after the input has been switched) هو Switch time."
+      },
+      {
+        id: 10, section: "mcq", badge: "MCQ • Q10",
+        question: "This is the basic time required to make the measurement itself.",
+        options: ["a- Settling time", "b- Switch time", "c- Signal measure time", "d- Auto-zero time"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Signal measure time — هو الزمن الأساسي المطلوب لإجراء عملية القياس نفسها."
+      },
+      {
+        id: 11, section: "mcq", badge: "MCQ • Q11",
+        question: "Once the value to be measured has been applied to the input, a certain time will be required for it to settle.",
+        options: ["a- Settling time", "b- Switch time", "c- Signal measure time", "d- Auto-zero time"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Settling time — زمن الاستقرار اللازم لثبات القراءة بعد تطبيق الإشارة على الدخل."
+      },
+      {
+        id: 12, section: "mcq", badge: "MCQ • Q12",
+        question: "When auto-range is selected, or range changes are made, it is necessary to zero the meter to ensure accuracy.",
+        options: ["a- Settling time", "b- Switch time", "c- Signal measure time", "d- Auto-zero time"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Auto-zero time — زمن التصفير التلقائي لضمان دقة القياس عند تغيير المدى (Range)."
+      },
+      {
+        id: 13, section: "mcq", badge: "MCQ • Q13",
+        question: "In some DMMs a calibration is periodically performed. This must be accounted for, especially where measurements are taken under automatic or computer control.",
+        options: ["a- Settling time", "b- Switch time", "c- ADC calibration time", "d- Auto-zero time"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) ADC calibration time — زمن المعايرة الدورية لمحول الإشارة (ADC) في بعض أجهزة DMM."
+      },
+      {
+        id: 14, section: "mcq", badge: "MCQ • Q14",
+        question: "Stands for alternating current (AC) in multi-meter symbols.",
+        options: ["a- c & d", "b- Squiggly line (~)", "c- Solid line", "d- Dashed line"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Squiggly line (~) — الخط المتموج يرمز للتيار المتردد (AC)."
+      },
+      {
+        id: 15, section: "mcq", badge: "MCQ • Q15",
+        question: "You use these settings when you are measuring a circuit with direct current in multi-meter symbols.",
+        options: ["a- c & d (Solid & Dashed line)", "b- Squiggly line", "c- Solid line", "d- Dashed line"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) c & d — التيار المستمر (DC) يُرمز له بخط متصل وتحته خط متقطع (⎓)."
+      },
+      {
+        id: 16, section: "mcq", badge: "MCQ • Q16",
+        question: "Digital multimeter is used for _____",
+        options: [
+          "a) measuring a.c. and d.c. current, voltage and resistance",
+          "b) measuring a.c. current and voltage",
+          "c) measuring d.c. current and resistance",
+          "d) measuring a.c. voltage and resistance"
+        ],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) — الملتيميتر الرقمي يقيس التيار والجهد (AC و DC) والمقاومة."
+      },
+      {
+        id: 17, section: "mcq", badge: "MCQ • Q17",
+        question: "Analog multimeters require power supply.",
+        options: ["a) True", "b) False"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) False — الملتيميتر التناظري (Analog) لا يحتاج لمصدر طاقة خارجي لقياس الجهد والتيار."
+      },
+      {
+        id: 18, section: "mcq", badge: "MCQ • Q18",
+        question: "Output of a digital multimeter is _____",
+        options: ["a) mechanical", "b) optical", "c) electrical", "d) analog"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) electrical — الملتيميتر الرقمي يعطي إشارة كهربية رقمية كخرج عبر محول A/D."
+      },
+      {
+        id: 19, section: "mcq", badge: "MCQ • Q19",
+        question: "Basic building blocks of digital multimeter are _____",
+        options: ["a) oscillator, amplifier", "b) diode, op amp", "c) rectifier, schmitt trigger", "d) A/D attenuator, counter"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) A/D attenuator, counter — المكونات الأساسية تشمل دائرة توهين (Attenuator) ومحول A/D وعداد (Counter)."
+      },
+      {
+        id: 20, section: "mcq", badge: "MCQ • Q20",
+        question: "Resistance is measured using _____",
+        options: ["a) constant current source", "b) constant voltage source", "c) variable current source", "d) variable voltage source"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) constant current source — تُقاس المقاومة بتمرير تيار ثابت معلوم القيمة وقياس هبوط الجهد عبرها."
+      },
+      {
+        id: 21, section: "mcq", badge: "MCQ • Q21",
+        question: "A multimeter is connected in _____ with the circuit component across which potential difference is to be measured.",
+        options: ["a) Parallel", "b) Series", "c) Series or parallel", "d) None of the above"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Parallel — لقياس فرق الجهد يُوصل الجهاز على التوازي (Parallel)."
+      },
+      {
+        id: 22, section: "mcq", badge: "MCQ • Q22",
+        question: "A voltmeter/multimeter should have _____ resistance when measuring voltage.",
+        options: ["a) Zero", "b) Very high", "c) Very low", "d) None of the above"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Very high — يجب أن تكون مقاومته عالية جداً حتى لا يسحب تياراً من الدائرة ويؤثر على القياس."
+      },
+      {
+        id: 23, section: "mcq", badge: "MCQ • Q23",
+        question: "The sensitivity of a multimeter is given in _____",
+        options: ["a) Ω", "b) Amperes", "c) KΩ/V", "d) none of the above"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) KΩ/V — حساسية الملتيميتر تُقاس بوحدة كيلو أوم لكل فولت (KΩ/V)."
+      },
+      {
+        id: 24, section: "mcq", badge: "MCQ • Q24",
+        question: "Two multimeters A and B have sensitivities of 10 KΩ/V and 30 KΩ/V respectively. Then:",
+        options: ["a) Multimeter A is more sensitive", "b) Multimeter B is more sensitive", "c) Both are equally sensitive", "d) None of the above"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Multimeter B is more sensitive — كلما زادت قيمة KΩ/V زادت حساسية الجهاز ودقته."
+      },
+      {
+        id: 25, section: "mcq", badge: "MCQ • Q25",
+        question: "The most accurate device for measuring voltage is _____",
+        options: ["a) Voltmeter", "b) Multimeter", "c) Oscilloscope"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Oscilloscope — الأوسيلوسكوب هو الأدق لقياس وعرض إشارات الجهد اللحظية."
+      },
+      {
+        id: 26, section: "mcq", badge: "MCQ • Q26",
+        question: "The horizontal plates of an oscilloscope are supplied with _____ to observe the waveform of signal.",
+        options: ["a) Sinusoidal wave", "b) Cosine wave", "c) Sawtooth wave", "d) None of the above"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Sawtooth wave — تُغذى الألواح الأفقية بموجة سن المنشار (Sawtooth) لمسح الشعاع أفقياً مع الزمن."
+      },
+      {
+        id: 27, section: "mcq", badge: "MCQ • Q27",
+        question: "An oscilloscope is used to measure _____",
+        options: ["a) Voltage", "b) Frequency", "c) Phase", "d) All of above"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) All of above — الأوسيلوسكوب يقيس الجهد والتردد وزاوية الطور (Phase)."
+      },
+      {
+        id: 28, section: "mcq", badge: "MCQ • Q28",
+        question: "Oscilloscope gives _____",
+        options: ["a) actual representation", "b) visual representation", "c) approximate representation", "d) incorrect representation"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) visual representation — يعطي تمثيلاً مرئياً للإشارات المتغيرة مع الزمن."
+      },
+      {
+        id: 29, section: "mcq", badge: "MCQ • Q29",
+        question: "Oscilloscope is _____",
+        options: ["a) an ohmmeter", "b) an ammeter", "c) a voltmeter", "d) a multimeter"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) a voltmeter — الأوسيلوسكوب في أساسه جهاز فولتميتر يرسم الجهد مع الزمن."
+      },
+      {
+        id: 30, section: "mcq", badge: "MCQ • Q30",
+        question: "Electron beam is deflected in _____",
+        options: ["a) 1 direction", "b) 4 directions", "c) 3 directions", "d) 2 directions"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) 2 directions — ينحرف الشعاع الإلكتروني في اتجاهين: أفقي (X) ورأسي (Y)."
+      },
+      {
+        id: 31, section: "mcq", badge: "MCQ • Q31",
+        question: "Oscilloscope is a _____",
+        options: ["a) fast x-y plotter", "b) slow x-y plotter", "c) medium x-y plotter", "d) not a plotter"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) fast x-y plotter — يعمل كراسم بياني سريع جداً للمحورين X و Y."
+      },
+      {
+        id: 32, section: "mcq", badge: "MCQ • Q32",
+        question: "Oscilloscope can't display micro seconds time.",
+        options: ["a) True", "b) False"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) False — الأوسيلوسكوب سريع جداً ويستطيع عرض إشارات في نطاق الميكروثانية والنانوثانية."
+      },
+      {
+        id: 33, section: "mcq", badge: "MCQ • Q33",
+        question: "Screen (CRT) is the heart of oscilloscope.",
+        options: ["a) True", "b) False"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) True — أنبوبة أشعة الكاثود/الشاشة تُعتبر قلب الأوسيلوسكوب."
+      },
+      {
+        id: 34, section: "mcq", badge: "MCQ • Q34",
+        question: "Typically oscilloscope represents _____",
+        options: ["a) current and time", "b) resistance and time", "c) voltage and time", "d) power and time"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) voltage and time — المحور الرأسي يمثل الجهد (Voltage) والأفقي يمثل الزمن (Time)."
+      },
+      {
+        id: 35, section: "mcq", badge: "MCQ • Q35",
+        question: "Oscilloscope gives the visual representation of time varying signals. The display of the signal is _____",
+        options: ["A. One dimensional", "B. Two dimensional", "C. Three dimensional", "D. Four dimensional"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (B) Two dimensional — العرض ثنائي الأبعاد (جهد على Y وزمن على X)."
+      },
+      {
+        id: 36, section: "mcq", badge: "MCQ • Q36",
+        question: "Principally oscilloscope is a _____",
+        options: ["A. Ammeter", "B. Voltmeter", "C. Wattmeter", "D. Watt-hour meter"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (B) Voltmeter — من حيث المبدأ الأساسي، الأوسيلوسكوب هو فولتميتر."
+      },
+      {
+        id: 37, section: "mcq", badge: "MCQ • Q37",
+        question: "The sweep generator of an oscilloscope is used to produce _____",
+        options: [
+          "A. Sinusoidal voltage for the horizontal deflection of electron beam",
+          "B. Saw tooth voltage for the vertical deflection of electron beam",
+          "C. Sinusoidal voltage for the vertical deflection of electron beam",
+          "D. Saw tooth voltage for the horizontal deflection of electron beam"
+        ],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (D) — مولد المسح (Sweep generator) ينتج جهد سن المنشار للانحراف الأفقي."
+      },
+      {
+        id: 38, section: "mcq", badge: "MCQ • Q38",
+        question: "Which part is called as heart of oscilloscope?",
+        options: ["A. Screen", "B. Sweep generator", "C. Trigger circuit", "D. Amplifier"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (A) Screen — الشاشة / أنبوبة أشعة الكاثود تُسمى قلب الأوسيلوسكوب."
+      },
+      {
+        id: 39, section: "mcq", badge: "MCQ • Q39",
+        question: "The light emitted by the zinc silicate coated fluorescent screen of cathode ray tube is usually of _____",
+        options: ["A. Green color", "B. Yellow color", "C. Blue color", "D. White color"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (A) Green color — مادة سليكات الزنك الفلورية تعطي ضوءاً أخضر اللون."
+      },
+      {
+        id: 40, section: "mcq", badge: "MCQ • Q40",
+        question: "If the bombardment of electrons ceases i.e. when the signal becomes zero then the light emitted by the screen will _____",
+        options: [
+          "A. Disappear immediately",
+          "B. Persist for some time then it will disappear",
+          "C. Will not disappear at all",
+          "D. None of these"
+        ],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (B) — يستمر الضوء لفترة قصيرة (خاصية الـ Persistence) ثم يختفي."
+      },
+      {
+        id: 41, section: "mcq", badge: "MCQ • Q41",
+        question: "In terms of the division on screen, the voltage of the waveform in oscilloscope is _____",
+        options: ["A. Average voltage", "B. RMS voltage", "C. Peak to peak voltage", "D. Maximum voltage"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (C) Peak to peak voltage — قياس المربعات الرأسية على الشاشة يعطي الجهد من القمة للقمة (Vp-p)."
+      },
+      {
+        id: 42, section: "mcq", badge: "MCQ • Q42",
+        question: "What is the main advantage of using a digital storage oscilloscope (DSO)?",
+        options: ["a) uses digital storage", "b) uses analog storage", "c) uses mixed mode storage", "d) uses disc storage"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) uses digital storage — يستخدم ذاكرة رقمية لتخزين الإشارة بدقة دون تدهور."
+      },
+      {
+        id: 43, section: "mcq", badge: "MCQ • Q43",
+        question: "The memory of a digital storage oscilloscope is limited.",
+        options: ["a) True", "b) False"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) False — ذاكرة الـ DSO الرقمية تحتفظ بالبيانات للمدة المطلوبة دون فقدان."
+      },
+      {
+        id: 44, section: "mcq", badge: "MCQ • Q44",
+        question: "The waveform is stored in _____",
+        options: ["a) compressed form", "b) analog form", "c) digital form", "d) mixed form"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) digital form — يتم تحويل الإشارة وتخزينها في صورة رقمية."
+      },
+      {
+        id: 45, section: "mcq", badge: "MCQ • Q45",
+        question: "Power requirement (for DSO memory) is _____",
+        options: ["a) low", "b) high", "c) medium", "d) zero"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) low — استهلاك الطاقة للذاكرة الرقمية منخفض جداً."
+      },
+      {
+        id: 46, section: "mcq", badge: "MCQ • Q46",
+        question: "The stored image can be displayed _____",
+        options: ["a) for a limited time", "b) for infinite time", "c) for zero time", "d) for an intermediate time"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) for infinite time — يمكن عرض الإشارة المخزنة لوقت غير محدود طالما يوجد مصدر طاقة."
+      },
+      {
+        id: 47, section: "mcq", badge: "MCQ • Q47",
+        question: "The analog signal is digitized using _____",
+        options: ["a) D/A converter", "b) Oscillator", "c) A/D converter", "d) Rectifier"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) A/D converter — محول التناظري إلى رقمي (ADC) هو المسؤول عن رقمنة الإشارة."
+      },
+      {
+        id: 48, section: "mcq", badge: "MCQ • Q48",
+        question: "How is the data displayed (in DSO)?",
+        options: ["a) through a screen", "b) through a computer", "c) through an FPGA", "d) through a microprocessor"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) through a microprocessor — تمر البيانات عبر معالج دقيق (Microprocessor) لمعالجتها وعرضها."
+      },
+      {
+        id: 49, section: "mcq", badge: "MCQ • Q49",
+        question: "A digital storage oscilloscope has _____",
+        options: ["a) 3 modes", "b) 2 modes", "c) 4 modes", "d) 5 modes"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) 3 modes — أوضاع التشغيل الثلاثة هي: Store و Roll و Hold/Save."
+      },
+      {
+        id: 50, section: "mcq", badge: "MCQ • Q50",
+        question: "A type of electronic test instrument that allows the observation of the change of an electrical signal over time, such that voltage and time describe a shape which is continuously graphed against a calibrated scale.",
+        options: ["a- ECG", "b- DMM", "c- Oscilloscope", "d- DVOM"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Oscilloscope — هذا هو التعريف القياسي لجهاز الأوسيلوسكوب."
+      },
+      {
+        id: 51, section: "mcq", badge: "MCQ • Q51",
+        question: "This is the attenuation or amplification of the signal. Use the volts/div control to adjust the amplitude of the signal to the desired measurement range.",
+        options: ["a- Graticule", "b- Vertical", "c- Horizontal", "d- Trigger"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Vertical — التحكم الرأسي (Volts/div) يضبط سعة/تكبير الإشارة."
+      },
+      {
+        id: 52, section: "mcq", badge: "MCQ • Q52",
+        question: "This is the time base. Use the sec/div control to set the amount of time per division represented.",
+        options: ["a- Graticule", "b- Vertical", "c- Horizontal", "d- Trigger"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Horizontal — التحكم الأفقي (Sec/div) يضبط قاعدة الزمن."
+      },
+      {
+        id: 53, section: "mcq", badge: "MCQ • Q53",
+        question: "Used to stabilize a repeated signal or single event.",
+        options: ["a- Graticule", "b- Vertical", "c- Horizontal", "d- Trigger"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Trigger — دائرة الـ Trigger تُستخدم لتثبيت الموجة المتكررة على الشاشة."
+      },
+      {
+        id: 54, section: "mcq", badge: "MCQ • Q54",
+        question: "A network of lines representing meridians and parallels on the screen of an oscilloscope, used as a measuring scale or an aid in locating objects.",
+        options: ["a- Graticule", "b- Vertical", "c- Horizontal", "d- Trigger"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Graticule — الشبكة المربعة المرسومة على شاشة الأوسيلوسكوب للقياس."
+      },
+      {
+        id: 55, section: "mcq", badge: "MCQ • Q55",
+        question: "_____ is the modeling of the human physiology such as vital signs, clinical signs and symptoms.",
+        options: ["a- ECG", "b- Patient", "c- Patient simulator", "d- SpO2"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Patient simulator — جهاز محاكاة المريض يولد الإشارات الحيوية لاختبار أجهزة المونيتور."
+      },
+      {
+        id: 56, section: "mcq", badge: "MCQ • Q56",
+        question: "Function of ECG _____",
+        options: ["a- Control heart signals", "b- Show heart signals", "c- Silence heart signals", "d- Create heart signals"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Show heart signals — وظيفة جهاز تخطيط القلب (ECG) هي إظهار وتسجيل إشارات القلب."
+      },
+      {
+        id: 57, section: "mcq", badge: "MCQ • Q57",
+        question: "All _____ simulations are grouped into related wave groups.",
+        options: ["a- Arrhythmias simulation", "b- Pacemaker", "c- Normal Sinus Rhythm simulation", "d- a & c"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Arrhythmias simulation — محاكاة اضطرابات نظم القلب تُجمع في مجموعات موجية مترابطة."
+      },
+      {
+        id: 58, section: "mcq", badge: "MCQ • Q58",
+        question: "_____ can adjust the amplitude of all TV Paced waveforms.",
+        options: ["a- Arrhythmias simulation", "b- Pacemaker", "c- Normal Sinus Rhythm simulation", "d- a & c"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Pacemaker — إعدادات منظم ضربات القلب (Pacemaker) تتحكم في سعة نبضات الـ Paced waveforms."
+      },
+      {
+        id: 59, section: "mcq", badge: "MCQ • Q59",
+        question: "Cardiac output measurement devices that use different techniques are _____",
+        options: ["a- Fick dye injection", "b- Doppler ultrasonography", "c- Bio-impedance", "d- a, b & c"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) a, b & c — كل هذه التقنيات تُستخدم لقياس النتاج القلبي (Cardiac Output)."
+      },
+      {
+        id: 60, section: "mcq", badge: "MCQ • Q60",
+        question: "Before you do a pressure leak test on a monitor, do the pressure leak test _____",
+        options: ["a- without monitor", "b- with monitor", "c- with the nurse", "d- a & c"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) without monitor — يُجرى اختبار تسريب الضغط أولاً بدون توصيل المونيتور للتأكد من سلامة الدائرة الهوائية."
+      },
+      {
+        id: 61, section: "mcq", badge: "MCQ • Q61",
+        question: "When you put the oximeter sensor on the artificial finger, make sure the red LEDs (light emitting diodes) are _____ the bottom.",
+        options: ["a- off", "b- in", "c- at", "d- on"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) on — حسب نص بنك الأسئلة: are on the bottom."
+      },
+      {
+        id: 62, section: "mcq", badge: "MCQ • Q62",
+        question: "You can _____ the degree of oxygen saturation in SpO2 parameters.",
+        options: ["a- raise only", "b- lower only", "c- raise or lower", "d- no answer"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) raise or lower — يمكنك رفع أو خفض نسبة تشبع الأكسجين في جهاز المحاكاة."
+      },
+      {
+        id: 63, section: "mcq", badge: "MCQ • Q63",
+        question: "You can test SpO2 under _____ light.",
+        options: ["a- white", "b- red", "c- yellow", "d- any"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) any — يمكن اختبار SpO2 تحت أي إضاءة محيطة."
+      },
+      {
+        id: 64, section: "mcq", badge: "MCQ • Q64",
+        question: "Some simulators _____ test Masimo Rainbow SpO2.",
+        options: ["a- can't", "b- can", "c- always", "d- no correct answer"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) can — بعض أجهزة المحاكاة الحديثة تستطيع اختبار تقنية Masimo Rainbow."
+      },
+      {
+        id: 65, section: "mcq", badge: "MCQ • Q65",
+        question: "The manufacturer must be known before you do a pulse oximeter test, optically through an _____",
+        options: ["a- real leg", "b- real finger", "c- artificial finger", "d- artificial leg"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) artificial finger — يتم الاختبار البصري لحساس النبض باستخدام الإصبع الصناعي (Artificial finger)."
+      },
+      {
+        id: 66, section: "mcq", badge: "MCQ • Q66",
+        question: "Oximeter Limits Test includes _____",
+        options: ["a- Oxygen Limits Test", "b- Pulse Rate Test", "c- Pulse Amplitude Test", "d- a, b & c"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) a, b & c — يشمل اختبار حدود الأكسجين ومعدل النبض وسعة النبضة."
+      },
+      {
+        id: 67, section: "mcq", badge: "MCQ • Q67",
+        question: "_____ are a series of steps that change the output of the simulator automatically.",
+        options: ["a- Oxygen Limits Test", "b- Pulse Rate Test", "c- Pulse Amplitude Test", "d- Autosequences"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Autosequences — التسلسلات التلقائية تنفذ خطوات الاختبار وتغير الخرج أوتوماتيكياً."
+      },
+      {
+        id: 68, section: "mcq", badge: "MCQ • Q68",
+        question: "If the tester is not to be used for more than a month, _____",
+        options: ["a- remove it from charger", "b- keep it in charger", "c- get new charger", "d- call for new tester"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) keep it in charger — حسب تعليمات بنك الأسئلة، يُترك الجهاز متصلاً بالشاحن للحفاظ على البطارية."
+      },
+      {
+        id: 69, section: "mcq", badge: "MCQ • Q69",
+        question: "_____ is a breakthrough measurement that allows clinicians to noninvasively and continuously monitor levels of methemoglobin in the blood.",
+        options: ["a- SpHb", "b- SpMet", "c- SpCO", "d- Leak Test"],
+        correctIndex: 3,
+        explanation: "تنبيه: الإجابة المسجلة في نموذج البنك الرسمي هي (d) Leak Test (بينما علمياً SpMet هو مقياس الميثيموجلوبين في الدم)."
+      },
+      {
+        id: 70, section: "mcq", badge: "MCQ • Q70",
+        question: "_____ is an instrument to accurately and swiftly verify the performance of infusion devices.",
+        options: ["a- Air Embolism", "b- Free Flow or Siphonage", "c- Infusion Pump Analyzer", "d- a & b"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Infusion Pump Analyzer — جهاز تحليل مضخات المحاليل يتحقق من دقة وأداء المضخة."
+      },
+      {
+        id: 71, section: "mcq", badge: "MCQ • Q71",
+        question: "Most infusion devices incorporate detecting warnings and alarm systems including _____",
+        options: ["a- air in tube", "b- excessive upstream pressure", "c- syringe empty", "d- a, b & c"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) a, b & c — تشمل الإنذارات وجود هواء في الأنبوب، وارتفاع الضغط، وفرغ المحقنة."
+      },
+      {
+        id: 72, section: "mcq", badge: "MCQ • Q72",
+        question: "Air in the tubing can be dangerous to the patient if it gets into the blood as approximately 3-8mL of air per kg can cause cardiac arrest.",
+        options: ["a- Air Embolism", "b- Free Flow or Siphonage", "c- Infusion Pump Analyzer", "d- a & b"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Air Embolism — الانسداد الهوائي (Air Embolism) يحدث عند دخول فقاعات هواء لمجرى الدم."
+      },
+      {
+        id: 73, section: "mcq", badge: "MCQ • Q73",
+        question: "If the pump is higher than 300mm above the patient's heart, and the roller clamp is fully open on a basic gravity infusion set-up, this causes _____",
+        options: ["a- Air Embolism", "b- Free Flow or Siphonage", "c- Infusion Pump Analyzer", "d- a & b"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Free Flow or Siphonage — التدفق الحر غير المنضبط للمحلول بسبب الجاذبية."
+      },
+      {
+        id: 74, section: "mcq", badge: "MCQ • Q74",
+        question: "They vary in procedure and equipment but fundamentally, the aim is to measure the accuracy of the delivery volume and flow rate over a range of time periods, typically between _____",
+        options: ["a- 20 min and 2 hour", "b- 10 min and 2 hour", "c- 20 min and 1 hour", "d- no correct answer"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) 20 min and 2 hour — المدة القياسية لاختبار دقة الحجم ومعدل التدفق تتراوح بين 20 دقيقة وساعتين."
+      },
+      {
+        id: 75, section: "mcq", badge: "MCQ • Q75",
+        question: "A flow is calculated based on temperature difference between two points within the sensor; the greater the temperature difference, the lower the flow.",
+        options: ["a- Volumetric", "b- Bubble tracking", "c- Mass", "d- Pressure based"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) Mass — قياس التدفق الكتلي الحراري (Thermal Mass Flow) يعتمد على فرق درجات الحرارة."
+      },
+      {
+        id: 76, section: "mcq", badge: "MCQ • Q76",
+        question: "Flow calculated based on the displacement of an inserted air bubble into the flow sensor part. The greater the displacement, the greater the flow.",
+        options: ["a- Volumetric", "b- Bubble tracking", "c- Mass", "d- Pressure based"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Bubble tracking — تقنية تتبع حركة فقاعة الهواء داخل الحساس لحساب معدل التدفق."
+      },
+      {
+        id: 77, section: "mcq", badge: "MCQ • Q77",
+        question: "Flow calculated after a certain volume has been delivered. The greater the volume over a certain time, the greater the flow.",
+        options: ["a- Volumetric", "b- Bubble tracking", "c- Mass", "d- Pressure based"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Volumetric — القياس الحجمي يحسب التدفق بقسمة الحجم المنقول على الزمن."
+      },
+      {
+        id: 78, section: "mcq", badge: "MCQ • Q78",
+        question: "Flow is regulated within the flow sensor to a set line pressure. The greater the potential pressure built-up in the line, the greater the flow rate.",
+        options: ["a- Volumetric", "b- Bubble tracking", "c- Mass", "d- Pressure based"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Pressure based — القياس المعتمد على فرق الضغط المتولد في المسار."
+      },
+      {
+        id: 79, section: "mcq", badge: "MCQ • Q79",
+        question: "Flow rate is calculated based on volume displaced by the syringe plunger over time.",
+        options: ["a- Volumetric", "b- Bubble tracking", "c- Mass", "d- Displacement of syringe plunger"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Displacement of syringe plunger — يُحسب التدفق من إزاحة مكبس السرنجة بالنسبة للزمن."
+      },
+      {
+        id: 80, section: "mcq", badge: "MCQ • Q80",
+        question: "_____ is the application of a high-frequency electric current to biological tissue as a means to cut, coagulate, desiccate, or fulgurate tissue.",
+        options: ["a- ECG", "b- ESU", "c- EMG", "d- EFG"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) ESU — وحدة الجراحة الكهربية (Electrosurgical Unit) تستخدم تياراً عالي التردد للقطع والكي."
+      },
+      {
+        id: 81, section: "mcq", badge: "MCQ • Q81",
+        question: "Electrosurgery Modes are _____",
+        options: ["a- Monopolar", "b- Bipolar", "c- Dipolar", "d- a & b"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) a & b — أوضاع الجراحة الكهربية هما أحادي القطب (Monopolar) وثنائي القطب (Bipolar)."
+      },
+      {
+        id: 82, section: "mcq", badge: "MCQ • Q82",
+        question: "_____ automates the testing and inspection of the output circuits and safety features of ESUs.",
+        options: ["a- ECG analyzer", "b- ESU analyzer", "c- EMG analyzer", "d- EFG analyzer"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) ESU analyzer — جهاز تحليل وحدات الجراحة الكهربية يفحص دوائر الخرج والأمان."
+      },
+      {
+        id: 83, section: "mcq", badge: "MCQ • Q83",
+        question: "The _____ provides an effective method of attaching a resistive load to the ESU under test and displays the output directly in either watts or HF current of the applied ESU signal.",
+        options: ["a- Generator Output Test", "b- Basic Contact Quality Monitor", "c- High frequency leakage test", "d- a & c"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) Generator Output Test — اختبار خرج المولد يقيس القدرة بالوات والتيار عالي التردد على حمل مقاوم."
+      },
+      {
+        id: 84, section: "mcq", badge: "MCQ • Q84",
+        question: "Perform this test on electrosurgical units without energizing the generator output. Do not connect the ESU active electrode to the Analyzer during this test.",
+        options: ["a- Generator Output Test", "b- Basic Contact Quality Monitor", "c- High frequency leakage test", "d- a & c"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Basic Contact Quality Monitor — اختبار مراقبة جودة تلامس البليت (CQM/REM) يُجرى بدون تفعيل الخرج."
+      },
+      {
+        id: 85, section: "mcq", badge: "MCQ • Q85",
+        question: "The _____ test circuit issues an alarm only if the patient loses contact with one or both of the two pads.",
+        options: ["a- Generator Output Test", "b- Basic Contact Quality Monitor", "c- High frequency leakage test", "d- a & c"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) Basic Contact Quality Monitor — يصدر إنذاراً عند فقدان تلامس البليت الأرضي مع جلد المريض لمنع الحروق."
+      },
+      {
+        id: 86, section: "mcq", badge: "MCQ • Q86",
+        question: "_____ of electrosurgical generators is required as specified in the standard.",
+        options: ["a- Generator Output Test", "b- Basic Contact Quality Monitor", "c- High frequency leakage test", "d- a & c"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) High frequency leakage test — اختبار التسريب عالي التردد مطلوب وفقاً للمعايير القياسية للأمان."
+      },
+      {
+        id: 87, section: "mcq", badge: "MCQ • Q87",
+        question: "At frequencies exceeding _____ kHz, the electrical current has a tendency to stray leading to decreased functionality and potential patient injury.",
+        options: ["a- 300", "b- 200", "c- 400", "d- 250"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) 300 — عند ترددات أعلى من 300 كيلوهرتز يميل التيار للتسرب الشارد."
+      },
+      {
+        id: 88, section: "mcq", badge: "MCQ • Q88",
+        question: "The Analyzer requires proper _____ so that it does not overheat during operation.",
+        options: ["a- ventilation", "b- test", "c- light", "d- patient"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) ventilation — يحتاج الجهاز لتهوية جيدة لمنع ارتفاع حرارته أثناء التشغيل."
+      },
+      {
+        id: 89, section: "mcq", badge: "MCQ • Q89",
+        question: "To avoid severe electrical shock, _____ before replacing fuses.",
+        options: ["a- disconnect the power source", "b- switch on device", "c- don't take action", "d- leave it"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) disconnect the power source — يجب فصل مصدر الكهرباء تماماً قبل استبدال الفيوزات."
+      },
+      {
+        id: 90, section: "mcq", badge: "MCQ • Q90",
+        question: "_____ is a device dedicated to a various range of electrical safety tests in order to check that the device under test is in compliance with electrical safety requirements.",
+        options: ["a- SpO2", "b- ESU", "c- An Electrical safety analyzer", "d- ESU analyzer"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) An Electrical safety analyzer — جهاز تحليل السلامة الكهربية للأجهزة الطبية."
+      },
+      {
+        id: 91, section: "mcq", badge: "MCQ • Q91",
+        question: "The Electrical Safety Analyzer does the following tests except _____",
+        options: ["a- Line (Mains) voltage", "b- Ground Wire (Earth) leakage", "c- Direct equipment leakage", "d- Basic (Wi-Fi) leakage"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) Basic (Wi-Fi) leakage — لا يوجد شيء اسمه تسريب واي فاي في اختبارات السلامة الكهربية."
+      },
+      {
+        id: 92, section: "mcq", badge: "MCQ • Q92",
+        question: "DUT_L1 meaning is _____",
+        options: ["a- test voltage", "b- device under test natural condition", "c- device under test live condition", "d- device under test"],
+        correctIndex: 2,
+        explanation: "الإجابة الصحيحة: (c) device under test live condition — خط الطور الحي (Live) للجهاز تحت الاختبار."
+      },
+      {
+        id: 93, section: "mcq", badge: "MCQ • Q93",
+        question: "DUT_L2 meaning is _____",
+        options: ["a- test voltage", "b- device under test natural condition", "c- device under test live condition", "d- device under test"],
+        correctIndex: 1,
+        explanation: "الإجابة الصحيحة: (b) device under test natural condition — الخط المتعادل (Neutral/L2) للجهاز تحت الاختبار."
+      },
+      {
+        id: 94, section: "mcq", badge: "MCQ • Q94",
+        question: "The Analyzer can make resistance and low current measurements through its Point-to-Point function.",
+        options: ["a- measuring leakage current", "b- measure resistance", "c- signal measure time", "d- making point to point measure"],
+        correctIndex: 3,
+        explanation: "الإجابة الصحيحة: (d) making point to point measure — وظيفة القياس من نقطة إلى نقطة (Point-to-Point)."
+      },
+      {
+        id: 95, section: "mcq", badge: "MCQ • Q95",
+        question: "The Analyzer can make true rms measurements for _____",
+        options: ["a- measuring leakage current", "b- measure resistance", "c- signal measure time", "d- making point to point measure"],
+        correctIndex: 0,
+        explanation: "الإجابة الصحيحة: (a) measuring leakage current — قياس القيمة الفعالة الحقيقية (True RMS) لتيار التسريب."
+      },
+
+      // ==================== PART 2: TRUE OR FALSE QUESTIONS (TF1 - TF13) ====================
+      {
+        id: 96, section: "tf", badge: "True / False • Q1",
+        question: "1. Frequency is in henry.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: التردد يُقاس بالهرتز (Hertz)، بينما الهنري وحدة قياس الحث (Inductance)."
+      },
+      {
+        id: 97, section: "tf", badge: "True / False • Q2",
+        question: "2. DUT is device under calibration.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: اختصار DUT يعني Device Under Test (الجهاز تحت الاختبار)."
+      },
+      {
+        id: 98, section: "tf", badge: "True / False • Q3",
+        question: "3. Digital multi-meters are now far more common due to their cost and precision.",
+        options: ["True", "False"],
+        correctIndex: 0,
+        explanation: "الإجابة: True ✅ — العبارة صحيحة؛ الملتيميتر الرقمي أكثر انتشاراً لدقته وتكلفته المناسبة."
+      },
+      {
+        id: 99, section: "tf", badge: "True / False • Q4",
+        question: "4. Time is displayed on oscilloscope from right to left vertically.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: الزمن يُعرض أفقياً من اليسار إلى اليمين (from left to right horizontally)."
+      },
+      {
+        id: 100, section: "tf", badge: "True / False • Q5",
+        question: "5. Volt appears on oscilloscope horizontally.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: الجهد (Volt) يُعرض رأسياً (Vertically) بينما الزمن أفقياً."
+      },
+      {
+        id: 101, section: "tf", badge: "True / False • Q6",
+        question: "6. Replace the batteries when the high battery indicator shows to prevent incorrect measurements.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: تُستبدل البطاريات عند ظهور مؤشر انخفاض البطارية (Low battery indicator)."
+      },
+      {
+        id: 102, section: "tf", badge: "True / False • Q7",
+        question: "7. Use the Product around explosive gas, vapor, or in damp or wet environments.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: يُمنع تماماً (Don't use) استخدام الجهاز بالقرب من الغازات القابلة للانفجار أو الأماكن الرطبة."
+      },
+      {
+        id: 103, section: "tf", badge: "True / False • Q8",
+        question: "8. The pulse oximeter component of the device is not intended to validate the SpO2 accuracy of pulse oximeter equipment.",
+        options: ["True", "False"],
+        correctIndex: 0,
+        explanation: "الإجابة: True ✅ — العبارة صحيحة وفقاً لدليل تشغيل جهاز المحاكاة."
+      },
+      {
+        id: 104, section: "tf", badge: "True / False • Q9",
+        question: "9. You can put fluid onto the Product surface. Fluid seepage into the electrical circuitry may cause the tester to fail.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: لا يمكنك (You can't) وضع السوائل على سطح الجهاز لأن تسربها للدوائر يتلفه."
+      },
+      {
+        id: 105, section: "tf", badge: "True / False • Q10",
+        question: "10. Pressure Gauge: This test causes the system to rise to the Set point pressure, which was defined when the auto sequence was edited.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: هذا تعريف اختبار مصدر الضغط (Pressure Source) وليس مقياس الضغط (Pressure Gauge)."
+      },
+      {
+        id: 106, section: "tf", badge: "True / False • Q11",
+        question: "11. Apply more than the rated voltage, between the terminals or between each terminal and earth ground.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: لا تطبق (Don't apply) جهداً أعلى من الجهد المقنن لتجنب الصعق وتلف الجهاز."
+      },
+      {
+        id: 107, section: "tf", badge: "True / False • Q12",
+        question: "12. Do not use the Product if device is damaged.",
+        options: ["True", "False"],
+        correctIndex: 0,
+        explanation: "الإجابة: True ✅ — العبارة صحيحة؛ يجب عدم استخدام الجهاز في حالة وجود تلف."
+      },
+      {
+        id: 108, section: "tf", badge: "True / False • Q13",
+        question: "13. Do not Measure a known voltage first to make sure that the Product operates correctly.",
+        options: ["True", "False"],
+        correctIndex: 1,
+        explanation: "الإجابة: False ❌ — التصحيح: يجب قياس جهد معلوم أولاً (Measure a known voltage first) للتأكد من سلامة عمل الجهاز."
+      }
+    ];
+
+    // App State
+    let selectedWelcomeScope = 'all';
+    let currentExamFilter = 'all';
+    let userAnswers = {}; // { questionId: chosenOptionIndex }
+
+    // DOM Elements
+    const welcomeScreen = document.getElementById('welcome-screen');
+    const examScreen = document.getElementById('exam-screen');
+    const resultScreen = document.getElementById('result-screen');
+    const questionsListEl = document.getElementById('questions-list');
+
+    // Live Scoreboard Elements
+    const liveSolvedEl = document.getElementById('live-solved');
+    const liveScoreEl = document.getElementById('live-score');
+    const liveCorrectEl = document.getElementById('live-correct');
+    const liveWrongEl = document.getElementById('live-wrong');
+    const tabWrongBtn = document.getElementById('tab-wrong-btn');
+    const progressBarEl = document.getElementById('progress-bar');
+
+    // Welcome Screen Scope Selection
+    document.querySelectorAll('.welcome-sec-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.welcome-sec-btn').forEach(b => {
+          b.classList.remove('border-indigo-600', 'bg-indigo-50/70');
+          b.classList.add('border-slate-200', 'bg-white');
+          const badge = b.querySelector('span');
+          badge.classList.remove('bg-indigo-600', 'text-white');
+          badge.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.remove('border-slate-200', 'bg-white');
+        btn.classList.add('border-indigo-600', 'bg-indigo-50/70');
+        const activeBadge = btn.querySelector('span');
+        activeBadge.classList.remove('bg-slate-100', 'text-slate-700');
+        activeBadge.classList.add('bg-indigo-600', 'text-white');
+        selectedWelcomeScope = btn.dataset.section;
+      });
+    });
+
+    // Update Sticky Live Scoreboard
+    function updateLiveScoreboard() {
+      const total = QUESTION_BANK.length;
+      let solved = 0;
+      let correct = 0;
+      let wrong = 0;
+
+      QUESTION_BANK.forEach(q => {
+        const ans = userAnswers[q.id];
+        if (ans !== undefined) {
+          solved++;
+          if (ans === q.correctIndex) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        }
+      });
+
+      const percentage = solved > 0 ? Math.round((correct / solved) * 100) : 0;
+
+      liveSolvedEl.textContent = `${solved} / ${total}`;
+      liveScoreEl.textContent = `${percentage}%`;
+      liveCorrectEl.textContent = `${correct}`;
+      liveWrongEl.textContent = `${wrong}`;
+      tabWrongBtn.textContent = `Wrong Answers Only (${wrong})`;
+      progressBarEl.style.width = `${Math.round((solved / total) * 100)}%`;
+    }
+
+    // Set Active Filter Tab in Exam Screen
+    function setExamFilter(filterName) {
+      currentExamFilter = filterName;
+      document.querySelectorAll('.exam-filter-tab').forEach(btn => {
+        const isTarget = btn.dataset.filter === filterName;
+        if (isTarget) {
+          btn.classList.remove('bg-slate-800', 'text-slate-300', 'text-red-300', 'hover:bg-slate-700');
+          btn.classList.add(filterName === 'wrong' ? 'bg-red-600' : 'bg-indigo-600', 'text-white');
+        } else {
+          btn.classList.remove('bg-indigo-600', 'bg-red-600', 'text-white');
+          btn.classList.add('bg-slate-800', 'hover:bg-slate-700');
+          btn.classList.add(btn.dataset.filter === 'wrong' ? 'text-red-300' : 'text-slate-300');
+        }
+      });
+      renderExamQuestions();
+    }
+
+    document.querySelectorAll('.exam-filter-tab').forEach(btn => {
+      btn.addEventListener('click', () => setExamFilter(btn.dataset.filter));
+    });
+
+    // Render Question Cards
+    function renderExamQuestions() {
+      questionsListEl.innerHTML = '';
+
+      const filtered = QUESTION_BANK.filter(q => {
+        if (currentExamFilter === 'mcq') return q.section === 'mcq';
+        if (currentExamFilter === 'tf') return q.section === 'tf';
+        if (currentExamFilter === 'wrong') {
+          const ans = userAnswers[q.id];
+          return ans !== undefined && ans !== q.correctIndex;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        questionsListEl.innerHTML = `
+          <div class="bg-white rounded-3xl p-8 text-center border border-slate-200 shadow-sm">
+            <div class="text-lg font-extrabold text-slatebrand-900 mb-1">No Questions in This View</div>
+            <p class="text-sm text-slate-500">Great job! You currently have no wrong answers recorded in this filter.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const letters = ['A', 'B', 'C', 'D'];
+
+      filtered.forEach(q => {
+        const chosenIdx = userAnswers[q.id];
+        const isAnswered = chosenIdx !== undefined;
+        const isRight = isAnswered && chosenIdx === q.correctIndex;
+
+        const card = document.createElement('div');
+        card.id = `q-card-${q.id}`;
+        card.className = `bg-white rounded-3xl p-5 sm:p-7 shadow-sm border-2 transition-all duration-300 ${
+          !isAnswered
+            ? 'border-slate-200/90'
+            : isRight
+            ? 'border-emerald-400'
+            : 'border-red-400'
+        }`;
+
+        const optionsHtml = q.options.map((optText, optIdx) => {
+          let btnClasses = 'border-slate-200 hover:border-indigo-500 hover:bg-indigo-50/40';
+          let letterClasses = 'bg-slate-100 group-hover:bg-indigo-100 text-slate-700 group-hover:text-indigo-700';
+          let iconHtml = '';
+
+          if (isAnswered) {
+            if (optIdx === q.correctIndex) {
+              btnClasses = 'border-emerald-500 bg-emerald-50/90';
+              letterClasses = 'bg-emerald-600 text-white';
+              iconHtml = '<span class="text-emerald-600 text-lg font-black">✓</span>';
+            } else if (optIdx === chosenIdx && !isRight) {
+              btnClasses = 'border-red-500 bg-red-50/90';
+              letterClasses = 'bg-red-600 text-white';
+              iconHtml = '<span class="text-red-600 text-lg font-black">✗</span>';
+            } else {
+              btnClasses = 'border-slate-200 opacity-55';
+            }
+          }
+
+          return `
+            <button
+              type="button"
+              data-qid="${q.id}"
+              data-optidx="${optIdx}"
+              ${isAnswered ? 'disabled' : ''}
+              class="option-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 ${btnClasses} transition flex items-center justify-between gap-3 group"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="opt-letter w-8 h-8 rounded-xl ${letterClasses} font-bold text-xs sm:text-sm flex items-center justify-center shrink-0 transition">
+                  ${q.section === 'tf' ? (optIdx === 0 ? 'T' : 'F') : letters[optIdx]}
+                </span>
+                <span class="text-sm sm:text-base font-medium text-slate-800 break-words">${optText}</span>
+              </div>
+              <span class="opt-icon shrink-0">${iconHtml}</span>
+            </button>
+          `;
+        }).join('');
+
+        let feedbackHtml = `<div id="feedback-box-${q.id}" class="hidden"></div>`;
+        if (isAnswered) {
+          if (isRight) {
+            feedbackHtml = `
+              <div id="feedback-box-${q.id}" class="mt-4 p-4 rounded-2xl border border-emerald-200 bg-emerald-50/80 text-emerald-950 text-sm animate-fade-in">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 font-extrabold text-emerald-700">
+                    <span>✓ Correct Answer!</span>
+                    <span class="arabic-text text-xs">(إجابة صحيحة)</span>
+                  </div>
+                  <button type="button" onclick="toggleNote(${q.id})" class="text-xs font-bold text-emerald-700 underline hover:text-emerald-900">
+                    Toggle Note
+                  </button>
+                </div>
+                <p id="note-text-${q.id}" class="mt-2 text-xs sm:text-sm text-emerald-900 leading-relaxed arabic-text" dir="rtl">
+                  ${q.explanation}
+                </p>
+              </div>
+            `;
+          } else {
+            feedbackHtml = `
+              <div id="feedback-box-${q.id}" class="mt-4 p-4 rounded-2xl border border-red-200 bg-red-50/85 text-red-950 text-sm animate-fade-in">
+                <div class="flex items-center gap-2 font-extrabold text-red-700 mb-1.5">
+                  <span>✗ Wrong Answer — Correction &amp; Explanation:</span>
+                  <span class="arabic-text text-xs">(التصحيح والشرح)</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-white border border-emerald-300 text-emerald-800 font-bold text-xs sm:text-sm mb-2">
+                  ✓ Correct Answer: ${q.options[q.correctIndex]}
+                </div>
+                <p class="text-xs sm:text-sm text-slate-800 leading-relaxed arabic-text" dir="rtl">
+                  ${q.explanation}
+                </p>
+              </div>
+            `;
+          }
+        }
+
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
+              #${q.id} of 108
+            </span>
+            <span class="text-xs font-bold ${q.section === 'tf' ? 'text-emerald-800 bg-emerald-50 border-emerald-200' : 'text-indigo-800 bg-indigo-50 border-indigo-200'} border px-3 py-1 rounded-full">
+              ${q.badge}
+            </span>
+          </div>
+
+          <h3 class="text-base sm:text-lg font-bold text-slatebrand-900 leading-relaxed">
+            ${q.question}
+          </h3>
+
+          <div class="mt-4 ${q.section === 'tf' ? 'grid grid-cols-1 sm:grid-cols-2 gap-2.5' : 'space-y-2.5'}" id="options-wrap-${q.id}">
+            ${optionsHtml}
+          </div>
+
+          ${feedbackHtml}
+        `;
+
+        questionsListEl.appendChild(card);
+      });
+
+      // Bind Click Listeners to Unlocked Options
+      document.querySelectorAll('.option-btn:not([disabled])').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qId = Number(btn.dataset.qid);
+          const optIdx = Number(btn.dataset.optidx);
+          handleAnswerSelection(qId, optIdx);
+        });
+      });
+    }
+
+    // Toggle Note Helper for Correct Answers
+    window.toggleNote = function(qId) {
+      const noteEl = document.getElementById(`note-text-${qId}`);
+      if (noteEl) {
+        noteEl.classList.toggle('hidden');
+      }
+    };
+
+    // Immediate Grading on Option Click
+    function handleAnswerSelection(qId, chosenIdx) {
+      if (userAnswers[qId] !== undefined) return;
+
+      userAnswers[qId] = chosenIdx;
+      const question = QUESTION_BANK.find(q => q.id === qId);
+      const isRight = chosenIdx === question.correctIndex;
+
+      const card = document.getElementById(`q-card-${qId}`);
+      const wrap = document.getElementById(`options-wrap-${qId}`);
+      const feedbackBox = document.getElementById(`feedback-box-${qId}`);
+      const buttons = wrap.querySelectorAll('.option-btn');
+
+      card.classList.remove('border-slate-200/90');
+      card.classList.add(isRight ? 'border-emerald-400' : 'border-red-400');
+
+      buttons.forEach((b, idx) => {
+        b.disabled = true;
+        b.classList.remove('hover:border-indigo-500', 'hover:bg-indigo-50/40');
+        const letterSpan = b.querySelector('.opt-letter');
+        const iconSpan = b.querySelector('.opt-icon');
+
+        if (idx === question.correctIndex) {
+          b.classList.remove('border-slate-200');
+          b.classList.add('border-emerald-500', 'bg-emerald-50/90');
+          letterSpan.classList.remove('bg-slate-100', 'text-slate-700');
+          letterSpan.classList.add('bg-emerald-600', 'text-white');
+          iconSpan.innerHTML = '<span class="text-emerald-600 text-lg font-black">✓</span>';
+        } else if (idx === chosenIdx && !isRight) {
+          b.classList.remove('border-slate-200');
+          b.classList.add('border-red-500', 'bg-red-50/90');
+          letterSpan.classList.remove('bg-slate-100', 'text-slate-700');
+          letterSpan.classList.add('bg-red-600', 'text-white');
+          iconSpan.innerHTML = '<span class="text-red-600 text-lg font-black">✗</span>';
+        } else {
+          b.classList.add('opacity-55');
+        }
+      });
+
+      if (isRight) {
+        feedbackBox.className = 'mt-4 p-4 rounded-2xl border border-emerald-200 bg-emerald-50/80 text-emerald-950 text-sm animate-fade-in';
+        feedbackBox.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 font-extrabold text-emerald-700">
+              <span>✓ Correct Answer!</span>
+              <span class="arabic-text text-xs">(إجابة صحيحة)</span>
+            </div>
+            <button type="button" onclick="toggleNote(${qId})" class="text-xs font-bold text-emerald-700 underline hover:text-emerald-900">
+              Toggle Note
+            </button>
+          </div>
+          <p id="note-text-${qId}" class="mt-2 text-xs sm:text-sm text-emerald-900 leading-relaxed arabic-text" dir="rtl">
+            ${question.explanation}
+          </p>
+        `;
+      } else {
+        feedbackBox.className = 'mt-4 p-4 rounded-2xl border border-red-200 bg-red-50/85 text-red-950 text-sm animate-fade-in';
+        feedbackBox.innerHTML = `
+          <div class="flex items-center gap-2 font-extrabold text-red-700 mb-1.5">
+            <span>✗ Wrong Answer — Correction &amp; Explanation:</span>
+            <span class="arabic-text text-xs">(التصحيح والشرح)</span>
+          </div>
+          <div class="p-2.5 rounded-xl bg-white border border-emerald-300 text-emerald-800 font-bold text-xs sm:text-sm mb-2">
+            ✓ Correct Answer: ${question.options[question.correctIndex]}
+          </div>
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed arabic-text" dir="rtl">
+            ${question.explanation}
+          </p>
+        `;
+      }
+
+      updateLiveScoreboard();
+    }
+
+    // Start Exam Immediately (No Name Input)
+    document.getElementById('start-exam-btn').addEventListener('click', () => {
+      userAnswers = {};
+      updateLiveScoreboard();
+      setExamFilter(selectedWelcomeScope);
+
+      welcomeScreen.classList.add('hidden');
+      resultScreen.classList.add('hidden');
+      examScreen.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Show Final Results Screen
+    function showFinalResults() {
+      const total = QUESTION_BANK.length;
+      let solved = 0;
+      let correct = 0;
+      let wrong = 0;
+
+      QUESTION_BANK.forEach(q => {
+        const ans = userAnswers[q.id];
+        if (ans !== undefined) {
+          solved++;
+          if (ans === q.correctIndex) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        }
+      });
+
+      const finalPct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      document.getElementById('res-percentage').textContent = `${finalPct}%`;
+      document.getElementById('res-total').textContent = total;
+      document.getElementById('res-solved').textContent = solved;
+      document.getElementById('res-correct').textContent = correct;
+      document.getElementById('res-wrong').textContent = wrong;
+
+      const badge = document.getElementById('result-badge');
+      if (finalPct >= 85) {
+        badge.textContent = 'Eng/ Oufaa Certified • ممتاز يا هندسة! (Excellent)';
+        badge.className = 'inline-block mt-3 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-emerald-500/25 text-emerald-200 border border-emerald-400/40';
+      } else if (finalPct >= 50) {
+        badge.textContent = 'Eng/ Oufaa Practice • مستوى جيد (Passed)';
+        badge.className = 'inline-block mt-3 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-indigo-500/25 text-indigo-200 border border-indigo-400/40';
+      } else {
+        badge.textContent = 'Eng/ Oufaa Practice • راجع الأسئلة الغلط وجرب تاني';
+        badge.className = 'inline-block mt-3 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-amber-500/25 text-amber-200 border border-amber-400/40';
+      }
+
+      setReviewFilter('all');
+
+      examScreen.classList.add('hidden');
+      resultScreen.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('header-finish-btn').addEventListener('click', showFinalResults);
+    document.getElementById('bottom-finish-btn').addEventListener('click', showFinalResults);
+
+    // Review List Rendering
+    function setReviewFilter(filter) {
+      document.querySelectorAll('.rev-filter-btn').forEach(b => {
+        const isActive = b.dataset.revfilter === filter;
+        b.classList.remove('bg-slatebrand-900', 'text-white', 'bg-red-50', 'text-red-700', 'bg-emerald-50', 'text-emerald-700', 'bg-slate-100', 'text-slate-700');
+        if (isActive) {
+          b.classList.add('bg-slatebrand-900', 'text-white');
+        } else if (b.dataset.revfilter === 'wrong') {
+          b.classList.add('bg-red-50', 'text-red-700');
+        } else if (b.dataset.revfilter === 'correct') {
+          b.classList.add('bg-emerald-50', 'text-emerald-700');
+        } else {
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        }
+      });
+
+      const reviewList = document.getElementById('review-list');
+      reviewList.innerHTML = '';
+
+      const filtered = QUESTION_BANK.filter(q => {
+        const ans = userAnswers[q.id];
+        if (filter === 'correct') return ans !== undefined && ans === q.correctIndex;
+        if (filter === 'wrong') return ans !== undefined && ans !== q.correctIndex;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        reviewList.innerHTML = `
+          <div class="bg-white rounded-3xl p-8 text-center border border-slate-200 text-slate-500 font-bold">
+            No questions match this filter.
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach(q => {
+        const ans = userAnswers[q.id];
+        const isSolved = ans !== undefined;
+        const isCorrect = isSolved && ans === q.correctIndex;
+
+        const card = document.createElement('div');
+        card.className = `bg-white rounded-3xl p-5 sm:p-6 border-2 ${
+          !isSolved ? 'border-slate-200' : isCorrect ? 'border-emerald-300' : 'border-red-300'
+        } shadow-sm`;
+
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-bold px-3 py-1 rounded-full ${
+              !isSolved
+                ? 'bg-slate-100 text-slate-700'
+                : isCorrect
+                ? 'bg-emerald-100 text-emerald-800'
+                : 'bg-red-100 text-red-800'
+            }">
+              ${!isSolved ? '• Not Solved' : isCorrect ? '✓ Correct' : '✗ Wrong'} — #${q.id}
+            </span>
+            <span class="text-xs text-slate-400 font-semibold">${q.badge}</span>
+          </div>
+
+          <h4 class="font-bold text-slatebrand-900 text-sm sm:text-base mb-3">${q.question}</h4>
+
+          <div class="space-y-1.5 text-xs sm:text-sm">
+            ${isSolved ? `
+              <div class="p-2.5 rounded-xl ${isCorrect ? 'bg-emerald-50 text-emerald-900 border border-emerald-200' : 'bg-red-50 text-red-900 border border-red-200'} font-semibold">
+                Your Answer: ${q.options[ans]}
+              </div>
+            ` : `
+              <div class="p-2.5 rounded-xl bg-slate-100 text-slate-600 font-semibold">
+                Status: Skipped / Not Answered
+              </div>
+            `}
+
+            ${!isCorrect ? `
+              <div class="p-2.5 rounded-xl bg-emerald-50 text-emerald-900 border border-emerald-200 font-bold">
+                ✓ Correct Answer: ${q.options[q.correctIndex]}
+              </div>
+            ` : ''}
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 arabic-text" dir="rtl">
+            ${q.explanation}
+          </div>
+        `;
+        reviewList.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.rev-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => setReviewFilter(btn.dataset.revfilter));
+    });
+
+    document.getElementById('review-wrong-jump-btn').addEventListener('click', () => {
+      setReviewFilter('wrong');
+      document.getElementById('review-section-anchor').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Restart & Back Home Actions
+    function restartExam() {
+      userAnswers = {};
+      updateLiveScoreboard();
+      setExamFilter(currentExamFilter);
+      resultScreen.classList.add('hidden');
+      examScreen.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('restart-top-btn').addEventListener('click', restartExam);
+    document.getElementById('restart-main-btn').addEventListener('click', restartExam);
+    document.getElementById('back-home-btn').addEventListener('click', () => {
+      resultScreen.classList.add('hidden');
+      examScreen.classList.add('hidden');
+      welcomeScreen.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
